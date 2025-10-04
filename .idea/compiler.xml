@@ -6,16 +6,32 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="UserManagement" />
+        <module name="BenefitInsurance" />
         <module name="RegistryServer" />
-        <module name="ProductService" />
+        <module name="Report" />
+        <module name="DataCollection" />
+        <module name="UserManagement" />
+        <module name="EligibilityDeterminition" />
+        <module name="MainAdmin" />
+        <module name="ApplicationRegistration" />
+        <module name="Correspondance" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="ProductService" target="17" />
+    </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="ApplicationRegistration" options="-parameters" />
+      <module name="BenefitInsurance" options="-parameters" />
+      <module name="Correspondance" options="-parameters" />
+      <module name="DataCollection" options="-parameters" />
+      <module name="EligibilityDeterminition" options="-parameters" />
+      <module name="MainAdmin" options="-parameters" />
       <module name="ProductService" options="-parameters" />
       <module name="RegistryServer" options="-parameters" />
+      <module name="Report" options="-parameters" />
       <module name="UserManagement" options="-parameters" />
     </option>
   </component>
